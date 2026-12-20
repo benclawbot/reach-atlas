@@ -1,6 +1,6 @@
 # Reach Atlas
 
-![Reach Atlas · Project House](assets/project-house-hero.svg)
+![Reach Atlas · Project House](assets/project-house-research-hero.webp)
 
 
 Reach Atlas is an offline, research-weighted US multimodal isochrone map. It lets you choose a major US city and see how far you can plausibly travel by road, rail-enabled trips, airport-enabled trips, or the fastest available option.
